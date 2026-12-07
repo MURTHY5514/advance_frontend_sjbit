@@ -1,0 +1,48 @@
+
+
+1. git init  --> to initialize
+2. git add .
+3. git status
+4. git commit -m "message"
+5. git remote add origin "url"
+6. git log  --oneline
+7. git remote -v
+8. git push origin main
+
+
+Team WorkFlow:
+==============
+spendwise:
+==========
+1. devA --> own the project 
+2. devB --> get the access from 
+devA and clone the project
+
+* git will track only files 
+not folder
+ 
+
+
+
+
+
+unknown workflow:(open source)
+==============================
+ex: git, linux, python, etc..
+
+
+devb:
+=====
+* he will create a branch
+ -->feature/login
+ --> work on changes
+ --> create a PR  to devA
+ 
+ 
+ 
+login
+
+--> 30 lines
+
+devA --> at line 5
+devB --> at line 5

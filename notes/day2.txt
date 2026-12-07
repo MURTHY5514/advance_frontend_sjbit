@@ -1,0 +1,213 @@
+Day2:
+=====
+run - node filename.js
+comment - crtl + /
+JS E6+:
+=======
+1. varibles - var,let and const
+2. arrow fucntions 
+3. array methods
+4. destructuring (Arrays and object)
+5. spread operator and rest operator
+6. import and export
+
+variables:
+==========
+* it is a container where data will 
+store.
+var - older way to create a varianle
+let - we cann't redeclare the var.
+const - we cann't change the value.
+
+* use "const" default.
+* when value changes use "let"
+
+block scope : let and const
+function sope : var
+
+functions:
+==========
+* it's a block of code  used to 
+perform some task
+* for code reuseability.
+types:
+======
+1. function decleration
+2. function expression
+3. arrow function
+
+arrow function:
+===============
+syntax:
+=======
+const fun_name = (para) =>{
+	//code
+}
+
+// add two numbers
+const add = (a,b)=>{
+	clg(`${a+b}`)
+}
+add(20,30);
+add(40,50);
+:
+
+Array methods:
+==============
+* to store multiple values
+syntax:
+=======
+const arr_name = [values using ,]
+
+const std_marks = [90,78,50,46];
+clg(atd_marks);
+
+Object:
+=======
+* real world entity
+syntax:
+=======
+const obj_name = {
+	key1:val1,
+	key2:val2,
+	key3:val3
+}
+
+const std = {
+	name:"Pavan",
+	age:21
+}
+
+clg(std)
+
+1. map -> to make changes in each 
+element
+* it will return new array
+2. filter -> to filter the elements
+in array
+* it will return new array
+3. find -> to find the element based
+on condition
+* it will retrun ele
+
+assignment:
+===========
+4. reduce
+5. some 
+6. every
+7. includes
+
+destructuring:
+==============
+* splitting intp multiple parts
+three:
+======
+1. object destructuring
+2. array destructuring
+3. function para destructuring
+
+spread and rest operator (...):
+===============================
+spread : used for cloning
+rest : used for store multiple values 
+in array while destructuring
+
+
+
+Reactjs:
+========
+Node.js:
+========
+node : node --version 
+npm : npm --version
+npm(node package manager)
+
+vite --> front end tool to create 
+UI projects ex: react, angular
+
+
+create-vite v9.4.0
+
+│
+◇  Project name:
+│  first_react
+│
+◇  Select a framework:
+│  React
+│
+◇  Select a variant:
+│  JavaScript
+│
+◇  Which linter to use?
+│  ESLint
+│
+◇  Add Vite DevTools?
+│  No
+│
+◇  Install with npm and start now?
+│  Yes
+│
+◇  Scaffolding project in D:\parvam_training\advance_frontend\day2\first_react...
+│
+◇  Installing dependencies with npm...
+
+added 145 packages, and audited 146 packages in 35s
+
+31 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+│
+◇  Starting dev server...
+
+> first_react@0.0.0 dev
+> vite
+
+
+  VITE v8.4.1  ready in 567 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+node_modules:
+=============
+* contains all dependencies of a project
+* no need to touch this folder
+public:
+=======
+* stores static resourses : images
+
+src:
+====
+* main folder where we will write the 
+code
+	
+1. assests : to store static resourses
+2. main.jsx : starting point of project
+3. App.jsx : first component in project.
+4. App.css : style for App.jsx
+5. index.css : it is a global css for entire
+project
+
+.gitignore : to ignore file and folder 
+while pushing to github.
+
+index.html : one html page for entire project
+all components render here only.
+
+package-lock.json : locaked version of 
+packages 
+package.json : it is a blueprint for 
+packages , contains dependencies and 
+devdependencies
+
+Readme.md : guide for instalation
+
+commands:
+=========
+npm run dev : to run react application
+npm install : it will install devdependencies
+in node_modules
+npm run build : used to build your react 
+project for deplyment  --> dist(folder)

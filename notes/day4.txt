@@ -1,0 +1,153 @@
+Day4:
+=====
+Handling API:
+=============
+1. Fetch --> built in js package
+2. axios --> we need to download this.
+
+promise:
+========
+1. pending
+2. completed
+3. error
+
+await --> to resolve the promise
+
+async --> when you use await key world
+the fun shlould be async
+* hence this concept we called async 
+programming
+
+
+JSON:
+=====
+* it is a js object every thing enclosed 
+with ""
+* we cannot write functions inside JSON.
+
+fetch:
+======
+Disadvantages:
+==============
+1. it won't show server error(500)
+2. we  need to convert json manually
+
+Axios:
+======
+* to create js project --> npm init -y
+
+npm init -y -> package.json
+
+change type --> module
+
+npm i axios
+
+JS:
+===
+1. commonjs
+2. module  --> use
+
+
+
+npm 
+
+
+React Router:
+=============
+* npm i react-router
+
+
+
+AI Tools:
+=========
+* chatgpt
+* gemini
+* claude
+* cursor --> ai editor
+* anitigravity -> ai editor
+* claude code --> cli 
+* anti gravity cli --> cli
+
+
+
+GIT and GITHUB:
+===============
+GIT -> version control system
+=============================
+* to track files changes wihtout creating
+new versions of same files
+* it will track
+	1. code/text chages
+	2. who as changed
+	3. at what date and time.
+* GIT will works offline
+
+GITHUB:
+=======
+* It is a remote repository 
+* where we can share the code b/w teams and 
+other devlopers in the world.
+* it works online
+
+commands:
+=========
+1. git init --> used to initialize the git 
+repository
+2. git status --> to check the status of repo.
+3. git add . --> to track chages
+4. git commit -m "message" --> to commit changes
+in local repo
+5. git log --Oneline --> to list all commits
+6. git branch --> to list all branches
+7. git switch -c branch_name --> to create and
+and switch branch.
+8. git switch branch_name --> to switch branch
+9. git push origin main --> to push code to 
+github.
+10. git pull origin main --> to pull code from 
+github.
+11. git fetch origin main --> to pull commits
+from github.
+12. git clone "url" --> to clone github repo.
+13. git merge branch_name --> to merge branch.
+14. git remote add origin "url" --
+ to link remote to local repo
+15. git remote -v --> to list all remote repo
+
+One time commands:
+==================
+1. git config user.name --> tell who is the 
+username of repo.
+2. git config user.email --> tell email of user
+3. git config --list --> to see all configs.
+4.git config --global init.defaultBranch main
+--> to make main as default branch.
+5. git config --global core.editor "code --wait"
+--> to make vs code as default editor.
+
+
+Indivudual Workflow:
+====================
+* he need to create a sepearte branch for each feature
+ex: login, register, home page 
+
+* they need to merge the code to main branch using "PR" or 
+merge
+PR --> Pull Request.
+
+Team Workflow:
+==============
+* default branch main/master
+dev1:
+=====
+* he need to create a sepearte branch for each feature
+ex: login, register, home page 
+
+dev2:
+=====
+* he need to create a sepearte branch for each feature
+ex: login, register, home page.
+
+* they need to merge the code to main branch using "PR"
+PR --> Pull Request.
+* not recomended to use "merge".

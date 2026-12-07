@@ -1,0 +1,178 @@
+Advance Frontend Engineering:
+=============================
+tools and technologies:
+=======================
+1. nodejs --> to run js 
+2. vscode(ide - integrated 
+dev env)
+	-> es7+ react
+	-> prettier -> code formatter
+	-> ESLint
+	-> Live Server
+3. GIT --> version control system
+-> local repository
+4. GITHUB --> cretate account
+--> remote repository
+
+nodejs:
+=======
+1. node --version --> to check the version
+
+vscode:
+=======
+https://code.visualstudio.com/download
+* used to write code
+
+
+GIT --> version control system
+===
+1. git --version
+* works offline
+* local
+
+GITHUB:
+=======
+* works online
+* remote
+
+remember:
+=========
+username
+email
+password
+
+
+request and response:
+=====================
+http request --> get data from server
+http response --> json data, html pages
+
+
+API(appication program interface):
+==================================
+1. rest api -> 
+HTTP(GET,POST,PUT,DELETE,patch,query)
+
+status code:
+============
+200 -> 599
+... --> more tools --> dev tools
+
+eelments --> html 
+console --> to run js
+netwrok --> request and response
+
+200 - 299 --> success
+300 - 399 --> redirect
+400 - 499 --> client side error
+500 - 599 --> server side error
+
+200 --> OK
+201 --> created
+404 --> not found
+401 --> unauthorized
+403 --> forbiden
+500 --> server error
+
+2. websocket --> whatsapp, telegram
+3. graphql
+4. webrtc -> google meet, zoom
+
+
+React component:
+================
+* each and evry part of html 
+ex: navbar, like button, side bar 
+
+folder str:
+===========
+advance frontend
+	day1 
+		html and css
+		
+cmd 
+code .
+
+. -> current working dir
+.. --> parent dir
+
+HTML:
+=====
+* to create str of web page
+1_first.html
+
+shift + 1 --> enter
+
+two types of tag in html:
+=========================
+1. block level tag:
+===================
+* tag will take a full width and next
+tag will starts with new line
+ex:
+===
+heading -> h1 - h6
+p -> p
+div -> div
+
+2. inline level tag:
+====================
+* tag will not take a full width and 
+not start with new line
+ex:
+===
+a, img, span
+
+lorem --> to create dummy para
+
+a:
+==
+target="_blank" --> open in new tab
+target="_self" --> open in same tab
+
+crtl + / --> comment 
+
+id --> unique
+class --> can be duplicated
+
+assignment:
+===========
+tables, order and unorder list
+
+
+CSS:
+====
+* for styling
+* different ways to use css
+1. inline css --> within tag
+============================
+ * use "style" as html attribute
+2. internal css -> within head
+==============================
+* style tag
+3. external css -> seperate file
+================================
+* create a seperate file .css
+* link tag --> for link(head)
+
+to access html from css we use
+"selectors"
+1. id --> #
+2. class --> .
+3. tag --> h1,p,div
+4. * --> overall tags
+
+
+JS:
+===
+* to give functionality for website
+two ways
+========
+1. internal js:
+===============
+* script tag  - above end of body
+2. external js:
+===============
+* create .js file
+* script tag --> link
+- above end of body

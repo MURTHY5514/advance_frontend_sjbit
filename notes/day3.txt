@@ -1,0 +1,55 @@
+Day3:
+=====
+JSX:
+====
+* Javascript + HTML used to render str in 
+react project 
+	ex: text, buttons, forms
+5 rules:
+========
+1. everything enclosed in parent tag
+ex: <div></div> , <></>
+2. {} --> runs Javascript
+3. events are camelCase --> onClick
+4. class --> className
+5. every tag should close --> <img/>,<br/>
+
+component:
+==========
+* fucntion returns jsx 
+src/components --> folder.
+
+props:
+======
+* sending data from parent to child components
+
+
+Hooks:
+======
+1. useState --> to handle the state in 
+webpage 
+ex: taking user input
+clicking the button
+
+
+LocalStorage: we can store only text.
+=============
+localStorage.setItem("key","val")
+localStorage.getItem("key")
+localStorage.removeItem("key")
+localStorage.clear()
+
+2. useEffect:
+=============
+* used to work on side effect
+* side effect -> background tasks(fetching
+data from server, storing data in local
+storage)
+
+
+Assignment:
+===========
+* show remaining tasks
+* search task
+* filter (all, pending, completed)
+* change title based on remaining task
